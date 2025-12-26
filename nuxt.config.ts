@@ -6,8 +6,8 @@ export default defineNuxtConfig({
       code: 'en',
       name: 'English',
     }, {
-      code: 'fr',
-      name: 'Français',
+      code: 'pt-BR',
+      name: 'Português (BR)',
     }],
   },
 })
